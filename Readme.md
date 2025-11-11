@@ -1,4 +1,4 @@
-# 💰 Finance Tracker
+# 💰 Finance Tracker Pro
 
 <div align="center">
 
@@ -6,63 +6,60 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-**Современное веб-приложение для отслеживания личных финансов с красивым интерфейсом**
+**Modern web application for personal finance tracking with AI-powered features**
 
-[Особенности](#особенности) • [Установка](#установка) • [Использование](#использование) • [API](#api) • [Разработка](#разработка)
+[Features](#features) • [Installation](#installation) • [Usage](#usage) • [API](#api) • [Development](#development)
 
 </div>
 
-## 📸 Демонстрация
+## 🚀 Features
 
-![Finance Tracker Interface](https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Finance+Tracker+Demo)
-*Интерфейс приложения - современный и интуитивно понятный*
+### 🤖 AI-Powered Intelligence
+- **Smart Category Prediction** - ML model automatically categorizes transactions
+- **Auto-suggestions** - Real-time category recommendations as you type
+- **Financial Health Scoring** - AI-driven assessment of your financial status
+- **Trend Analysis** - Machine learning for spending pattern recognition
 
-## 🚀 Особенности
+### 💰 Core Financial Tracking
+- ✅ **Income & Expense Tracking** - Simple transaction management
+- ✅ **Real-time Balance Calculation** - Instant financial overview
+- ✅ **Category Management** - Flexible categorization system
+- ✅ **Transaction History** - Complete audit trail
+- ✅ **Monthly Summaries** - Period-based financial overviews
 
-### 💫 Основной функционал
-- ✅ **Учет доходов и расходов** - простой ввод операций
-- ✅ **Автоматический расчет баланса** -实时 обновление
-- ✅ **Категоризация операций** - гибкая система категорий
-- ✅ **История операций** - полная история всех транзакций
-- ✅ **Визуализация финансов** - наглядные карточки баланса
+### 📊 Advanced Analytics
+- ✨ **Financial Health Dashboard** - Comprehensive scoring system
+- 📈 **Spending Trends** - Visual trend analysis with direction indicators
+- 🏷️ **Category Breakdown** - Detailed spending by category
+- 💡 **Smart Recommendations** - Personalized financial advice
+- 🔔 **Proactive Notifications** - Budget alerts and anomaly detection
 
-### 🎨 Пользовательский интерфейс
-- ✨ **Современный дизайн** - Tailwind CSS + красивые компоненты
-- 📱 **Адаптивность** - оптимизация для всех устройств
-- 🎯 **Интуитивный UX** - простое и понятное управление
-- ⚡ **Real-time обновления** - мгновенное отображение изменений
-
-### 🔧 Технические преимущества
-- 🐳 **Docker контейнеризация** - простая установка и развертывание
-- 🗄️ **PostgreSQL** - надежное хранение данных
-- 🔒 **Валидация данных** - на фронтенде и бэкенде
-- 📊 **REST API** - готовый API для расширения
-
-## 🛠 Технологии
+## 🛠 Technology Stack
 
 **Backend:**
-- **FastAPI** - современный Python фреймворк
-- **SQLAlchemy** - ORM для работы с БД
-- **PostgreSQL** - реляционная база данных
-- **Pydantic** - валидация данных
+- **FastAPI** - Modern, fast web framework for Python
+- **SQLAlchemy** - Python SQL toolkit and ORM
+- **PostgreSQL** - Powerful relational database
+- **Scikit-learn** - Machine learning for category prediction
+- **Pydantic** - Data validation using Python type annotations
 
 **Frontend:**
-- **HTML5** + **JavaScript** - чистая верстка
-- **Tailwind CSS** - утилитарный CSS фреймворк
-- **Font Awesome** - иконки
+- **HTML5** - Semantic markup
+- **Vanilla JavaScript** - Pure JS for interactions
+- **Tailwind CSS** - Utility-first CSS framework
+- **Font Awesome** - Beautiful icons
 
 **Infrastructure:**
-- **Docker** - контейнеризация
-- **Docker Compose** - оркестрация контейнеров
+- **Docker** - Containerization platform
+- **Docker Compose** - Multi-container application management
 
-## 📦 Установка
+## 📦 Installation
 
-### Docker (рекомендуется)
+### Method 1: Docker (Recommended)
 
-1. **Клонируйте репозиторий:**
+1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/finance-tracker.git
-cd finance-tracker
-docker-compose up --build
-http://localhost:8000
+git clone https://github.com/yourusername/finance-tracker-pro.git
+cd finance-tracker-pro
